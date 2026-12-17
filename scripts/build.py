@@ -168,11 +168,12 @@ def check():
     if not f.exists():
         sys.exit(f"missing {f}")
     title, body, sources, failed = parse(f.read_text(encoding="utf-8"))
-    words = len(re.sub(r"<[^>]+>", " ", body).split())
+    plain = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    words = len(plain.split())
     problems = []
     if "http" in body or "www." in body:
         problems.append("URL found in spoken body")
-    if re.search(r"[|*#•→]|[\U0001F300-\U0001FAFF]", re.sub(r"<[^>]+>", "", body)):
+    if re.search(r"[|*#•→$%&]|[\U0001F300-\U0001FAFF]", plain):
         problems.append("symbol/emoji/markdown found in spoken body")
     if not failed and not sources:
         problems.append("no Sources section")
