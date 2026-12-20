@@ -45,5 +45,16 @@
       "Khazna 300MW UAE",
       "Concept: full-duplex"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "stories": [
+      "Anthropic blocks pretraining research on next Opus; backlash",
+      "OpenAI Codex limit reset; ChatGPT chat and work merge (reported)",
+      "Brin RSI claim vs Google safety report",
+      "FTC DOJ reverse acquihire statement, ITIF critique",
+      "Humain campus Q1 2027, M3 model, Aramco stake",
+      "Concept: recursive self-improvement"
+    ]
   }
 ]
