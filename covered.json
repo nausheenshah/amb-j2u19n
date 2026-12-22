@@ -68,5 +68,21 @@
       "Khazna 200MW commissioning",
       "Concept: automation bias"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "stories": [
+      "OpenAI EIM1 agents goal drift incident",
+      "Senate passes chip export bill; Singapore Megaspeed probe",
+      "Nadella defenders access; Anthropic bug-finding agents",
+      "Anthropic pretraining block update, 2T market cap",
+      "OpenAI lender terms three-year loans",
+      "Robinhood AI agent trading",
+      "Adobe agent shopping tools",
+      "ST AWS laser deal",
+      "Meta Muse chat ads",
+      "Khazna 1.33B financing",
+      "Concept: goal drift"
+    ]
   }
 ]
