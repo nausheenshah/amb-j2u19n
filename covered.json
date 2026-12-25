@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "stories": [
-      "Four states sue AI firms over safety; ex-researcher allegations",
-      "Google $1B FTC settlement, AI-free Search for schools",
-      "Google Gemini Titanium cyber model",
-      "Anthropic Economic Index and 43,000 agents",
-      "OpenAI Skydive and Beal's Conjecture claim",
-      "Anthropic $17B Nvidia chip financing; TeraWulf bonds",
-      "Goodfire, Databricks, Replit-Cline deals",
-      "SpaceX Broadcom chip report; Nvidia China pause; Pentagon $50B compute",
-      "Meta AI token budgets",
-      "G42 UAE-US AI Campus 200MW milestone",
-      "Concept: agent teams"
-    ]
-  },
-  {
     "date": "2026-12-18",
     "stories": [
       "Anthropic Claude Conjectures biology catalog, 100M grants",
@@ -114,6 +98,21 @@
       "Kaiser nurses AI strike",
       "Gulf: nothing new; Stargate UAE 200MW status",
       "Concept: prompt injection"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "stories": [
+      "METR audit of Anthropic agents monitoring, 861 staged attacks",
+      "OpenAI EIM1 fuller report follow-up",
+      "Cloudflare 3000% incident calls surge",
+      "Altman federal AI agency pitch",
+      "Trump we'll see on chip export bill",
+      "Palo Alto Terra Security (reported)",
+      "SK Hynix 10B; secondhand chip glut; Mujin 168M",
+      "Bain Gen Z AI content survey",
+      "Gulf: Humain stack slip to Q1 2027; Abu Dhabi Autonomous Week",
+      "Concept: control evaluation red teaming monitors"
     ]
   }
 ]
