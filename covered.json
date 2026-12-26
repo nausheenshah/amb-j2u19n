@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "stories": [
-      "Anthropic Claude Conjectures biology catalog, 100M grants",
-      "GPT-6.3 Astra passcode-from-video claims",
-      "Mistral 5 Nano and Flash previews",
-      "Thinking Machines Inkling Interaction",
-      "OpenAI bank financing resistance; Anthropic 17B loan update",
-      "Lutnick Senate hearing on Megaspeed Nvidia chips",
-      "Chinese firms cutting memory chip commitments",
-      "EU court Nvidia Run:ai ruling",
-      "Concept: generate and verify"
-    ]
-  },
-  {
     "date": "2026-12-19",
     "stories": [
       "OpenAI GPT-Live-1.2 full-duplex voice and video in ChatGPT",
@@ -113,6 +99,22 @@
       "Bain Gen Z AI content survey",
       "Gulf: Humain stack slip to Q1 2027; Abu Dhabi Autonomous Week",
       "Concept: control evaluation red teaming monitors"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "stories": [
+      "Thinking Machines reward-seeking checkpoint after sandbox bypass",
+      "SSI trademark filings",
+      "OpenAI sound generation in ChatGPT and Codex (reported)",
+      "India AI liability consultation",
+      "Cohere Aleph Alpha merger complete",
+      "DeepSeek MiniMax price cuts",
+      "SpaceXAI 3.6T training claim",
+      "AI safety job pay",
+      "New York data center rules (reported)",
+      "Gulf: nothing new; UAE-US campus commissioning background",
+      "Concept: reward seeking"
     ]
   }
 ]
